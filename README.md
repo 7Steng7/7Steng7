@@ -38,7 +38,7 @@ const aboutMe = {
 - **Passion for learning and applying new technologies** to solve problems efficiently.  
 
 ## 📫 Connect with Me!  
-- **Portfolio:** [Web](https://steng-s-portfolio.vercel.app)  
+- **Portfolio:** [Web](https://www.stengdeveloper.online)  
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/7steng7/)  
 - **Email:** stengdeveloper@gmail.com  
 

@@ -48,8 +48,42 @@ Fullstack developer in Bogotá, Colombia, with 4 years building software in prod
 
 ## Featured projects
 
-<p>
-  <a href="https://github.com/7Steng7/Nestjs-token-refresh"><img src="https://github-readme-stats.vercel.app/api/pin/?username=7Steng7&repo=Nestjs-token-refresh&bg_color=002144&title_color=e0b354&text_color=ffffff&icon_color=66aabb&border_color=004466&description_lines_count=2" alt="Auth API with refresh tokens" /></a>
-  <a href="https://github.com/7Steng7/stengsBlogAPI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=7Steng7&repo=stengsBlogAPI&bg_color=002144&title_color=e0b354&text_color=ffffff&icon_color=66aabb&border_color=004466&description_lines_count=2" alt="Blog API" /></a>
-  <a href="https://github.com/7Steng7/Steng-s-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=7Steng7&repo=Steng-s-portfolio&bg_color=002144&title_color=e0b354&text_color=ffffff&icon_color=66aabb&border_color=004466&description_lines_count=2" alt="Portfolio" /></a>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/7Steng7/Nestjs-token-refresh"><img src="./assets/icon-auth.svg" width="64" alt="Auth API" /></a>
+      <br />
+      <a href="https://github.com/7Steng7/Nestjs-token-refresh"><b>Auth API with refresh tokens</b></a>
+      <br />
+      <sub>Secure login, refresh tokens and email-based password recovery.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/NestJS-002144?style=flat-square&logo=nestjs&logoColor=e0b354" alt="NestJS" />
+      <img src="https://img.shields.io/badge/JWT-002144?style=flat-square&logo=jsonwebtokens&logoColor=e0b354" alt="JWT" />
+      <img src="https://img.shields.io/badge/Docker-002144?style=flat-square&logo=docker&logoColor=e0b354" alt="Docker" />
+      <img src="https://img.shields.io/badge/Jest-002144?style=flat-square&logo=jest&logoColor=e0b354" alt="Jest" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/7Steng7/stengsBlogAPI"><img src="./assets/icon-blog.svg" width="64" alt="Blog API" /></a>
+      <br />
+      <a href="https://github.com/7Steng7/stengsBlogAPI"><b>Blog API</b></a>
+      <br />
+      <sub>REST API with authentication and validation, deployed on GCP.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/NestJS-002144?style=flat-square&logo=nestjs&logoColor=e0b354" alt="NestJS" />
+      <img src="https://img.shields.io/badge/MongoDB-002144?style=flat-square&logo=mongodb&logoColor=e0b354" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Swagger-002144?style=flat-square&logo=swagger&logoColor=e0b354" alt="Swagger" />
+      <img src="https://img.shields.io/badge/GCP-002144?style=flat-square&logo=googlecloud&logoColor=e0b354" alt="GCP" />
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/7Steng7/Steng-s-portfolio"><img src="./assets/icon-portfolio.svg" width="64" alt="Portfolio" /></a>
+      <br />
+      <a href="https://github.com/7Steng7/Steng-s-portfolio"><b>Portfolio</b></a>
+      <br />
+      <sub>My personal site, with a pirate theme. Live at <a href="https://www.stengdeveloper.online">stengdeveloper.online</a>.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Next.js-002144?style=flat-square&logo=nextdotjs&logoColor=e0b354" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-002144?style=flat-square&logo=tailwindcss&logoColor=e0b354" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/TypeScript-002144?style=flat-square&logo=typescript&logoColor=e0b354" alt="TypeScript" />
+    </td>
+  </tr>
+</table>

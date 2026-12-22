@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Chat con agenda">
+  <rect width="72" height="72" rx="16" fill="#002144"/>
+  <rect x="1" y="1" width="70" height="70" rx="15" fill="none" stroke="#004466" stroke-width="2"/>
+  <path d="M18 20 h28 a6 6 0 0 1 6 6 v14 a6 6 0 0 1 -6 6 h-16 l-9 7 v-7 h-3 a6 6 0 0 1 -6 -6 v-14 a6 6 0 0 1 6 -6 z" fill="#e0b354"/>
+  <path d="M25 33 l5 5 l10 -10" fill="none" stroke="#002144" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="50" r="8" fill="#002144" stroke="#66aabb" stroke-width="3"/>
+  <path d="M52 46 v4 l3 2" fill="none" stroke="#66aabb" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
